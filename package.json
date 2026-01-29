@@ -1,13 +1,12 @@
 {
-  "name": "console-automation-mcp",
+  "name": "@iflow-mcp/ooples-console-automation",
   "version": "1.0.2",
   "description": "MCP server for AI-driven console application automation and monitoring",
   "mcpName": "io.github.ooples/console-automation-mcp",
   "main": "dist/mcp/server.js",
   "type": "module",
   "bin": {
-    "console-automation-mcp": "./dist/mcp/server.js",
-    "mcp-console": "./dist/mcp/server.js"
+    "iflow-mcp-ooples-console-automation": "./dist/mcp/server.js"
   },
   "scripts": {
     "build": "tsc",
